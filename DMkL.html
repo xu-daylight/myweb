@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026七月新番</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft Yahei",sans-serif;}
+        nav{
+            background:#f46888;
+            display:flex;
+            justify-content:center;
+            gap:4px;
+        }
+        nav a{
+            color:white;
+            text-decoration:none;
+            padding:12px 24px;
+            font-size:16px;
+        }
+        nav a.active{
+            background:#fff;
+            color:#f46888;
+        }
+        .page{display:none;}
+        .page.show{display:block;}
+        .banner{width:100%;height:420px;object-fit:cover;}
+        .container{width:95%;max-width:1000px;margin:0 auto;padding:16px 0;}
+        h2{margin:16px 0;color:#d64768;border-left:4px solid #f46888;padding-left:8px;}
+        .img-grid{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:12px;
+            margin:16px 0;
+        }
+        .img-grid img{
+            width:100%;
+            border-radius:12px;
+            aspect-ratio:1/1;
+            object-fit:cover;
+        }
+        .role-item{
+            display:flex;
+            gap:12px;
+            margin:20px 0;
+        }
+        .role-item img{width:120px;height:120px;border-radius:8px;object-fit:cover;}
+        .role-text h3{color:#d64768;margin-bottom:6px;}
+        .login-box{
+            width:420px;
+            margin:30px auto;
+            border:1px solid #ddd;
+            padding:24px;
+            border-radius:10px;
+        }
+        .login-box h2{text-align:center;border:none;}
+        .login-box input{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border:1px solid #ccc;
+            border-radius:4px;
+        }
+        .login-box button{
+            width:100%;
+            padding:10px;
+            background:#f46888;
+            color:white;
+            border:none;
+            border-radius:4px;
+            font-size:16px;
+        }
+        footer{
+            background:#f46888;
+            color:white;
+            text-align:center;
+            padding:10px;
+            margin-top:30px;
+        }
+        .anime-card{
+            border:1px solid #eee;
+            padding:16px;
+            border-radius:10px;
+            margin:16px 0;
+        }
+        .anime-card h3{color:#d64768;margin-bottom:8px;}
+        .anime-card img{
+            width:100%;
+            border-radius:8px;
+            margin:10px 0;
+            max-height:360px;
+            object-fit:cover;
+        }
+        textarea{
+            width:100%;
+            height:180px;
+            padding:10px;
+            border:1px solid #ccc;
+            border-radius:6px;
+        }
+        .submit-btn{
+            margin-top:10px;
+            padding:8px 20px;
+            background:#f46888;
+            color:white;
+            border:none;
+            border-radius:4px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+<!-- 导航栏 -->
+<nav>
+    <a href="#" onclick="switchPage('home', this); return false;" class="active">首页</a>
+    <a href="#" onclick="switchPage('intro', this); return false;">剧情简介</a>
+    <a href="#" onclick="switchPage('role', this); return false;">角色介绍</a>
+    <a href="#" onclick="switchPage('gallery', this); return false;">图片鉴赏</a>
+    <a href="#" onclick="switchPage('msg', this); return false;">留言</a>
+    <a href="#" onclick="switchPage('login', this); return false;">登录</a>
+</nav>
+
+<!-- 首页 -->
+<div id="home" class="page show">
+    <div class="container">
+        <div class="anime-card">
+            <h3>正相反的你和我 第二季</h3>
+            <img src="img/fan1.jpg" alt="正相反的你和我">
+            <p>《正相反的你和我》第二季，2026年7月5日开播，改编自阿贺泽红茶漫画，写实青春恋爱番。外向敏感的铃木实优与清冷自洽的谷悠介，性格完全相反，相互治愈成长。</p >
+        </div>
+        <div class="anime-card">
+            <h3>碧蓝之海 第三季</h3>
+            <img src="img/fan2.jpg" alt="碧蓝之海3">
+            <p>《碧蓝之海 第三季》2026年7月6日开播，搞笑潜水青春番。北原伊织在伊豆的潜水社团Peek a Boo继续爆笑闹剧，潜水是副业，狂欢才是主业！</p >
+        </div>
+        <div class="anime-card">
+            <h3>再见菈菈</h3>
+            <img src="img/fan3.jpg" alt="再见菈菈">
+            <p>人鱼公主菈菈爱上人类王子，触碰人鱼禁忌的爱恋。时隔两百年，菈菈在琵琶湖苏醒，再次踏上寻找真爱之旅，浪漫奇幻童话动画。</p >
+        </div>
+        <div class="anime-card">
+            <h3>超超超超超喜欢你的100个女朋友 第三季</h3>
+            <img src="img/fan4.jpg" alt="100个女朋友第三季">
+            <p>恋爱喜剧神作续篇，爱城恋太郎继续和他一百位命中注定的女友开启欢乐日常，爆笑、高甜、脑洞拉满！</p >
+        </div>
+        <h2>图片鉴赏</h2>
+        <div class="img-grid">
+            <img src="img/fan1.jpg">
+            <img src="img/fan2.jpg">
+            <img src="img/fan3.jpg">
+            <img src="img/fan4.jpg">
+            <img src="img/fan1.1.jpg">
+            <img src="img/fan2.1.jpg">
+            <img src="img/fan3.1.jpg">
+            <img src="img/fan4.1.jpg">
+            <img src="img/fan1.2.jpg">
+        </div>
+    </div>
+    <footer>2026七月新番</footer>
+</div>
+
+<!-- 剧情简介 -->
+<div id="intro" class="page">
+    <img class="banner" src="img/banner.jpg" alt="banner">
+    <div class="container">
+        <h2>正相反的你和我 第二季 剧情简介</h2>
+        <p>人气少女铃木实优，外表开朗热闹，内心敏感，习惯讨好别人；邻座男生谷悠介安静内敛，不在意别人眼光，遵从本心。两人性格截然相反，互相吸引，确认交往之后，一起面对青春期的烦恼，慢慢学会接纳真实的自己，是一部没有狗血误会、贴近现实的青春恋爱动画。</p >
+        <br>
+        <h2>碧蓝之海 第三季 剧情简介</h2>
+        <p>大学生北原伊织寄居在伊豆的潜水店“碧蓝之海”，加入潜水社团Peek a Boo。社团名义上是潜水社，实际上是一群壮汉喝酒狂欢的欢乐聚集地。伊织和好友今村耕平，每天上演无厘头爆笑闹剧。第三季里潜水店要在帕劳开设分店，众人迎来新的冒险故事，爆笑和热血潜水同时上线。</p >
+        <br>
+        <h2>再见菈菈 剧情简介</h2>
+        <p>人鱼公主菈菈，在深海王国被家人宠爱长大。她爱上陆地的人类王子，这是人鱼族禁止的爱恋。菈菈借助女巫的药水变成人类，代价是如果得不到真爱，就会化为泡沫消散。当年的悲剧发生后，两百年过去，菈菈在琵琶湖重新苏醒，继续寻找属于自己的真爱。</p >
+        <br>
+        <h2>超超超超超喜欢你的100个女朋友 第三季 剧情简介</h2>
+        <p>男主爱城恋太郎，在初中毕业时被神明告知，他会遇到100位命中注定的恋人。如果拒绝其中任何一人，对方就会遭遇不幸。温柔的恋太郎选择接纳所有人，开启和一百位女友的甜蜜爆笑日常，第三季继续加入新角色，欢乐加倍。</p >
+    </div>
+    <footer>2026七月新番</footer>
+</div>
+
+<!-- 角色介绍 -->
+<div id="role" class="page">
+    <img class="banner" src="img/banner.jpg" alt="banner">
+    <div class="container">
+        <h2>正相反的你和我 角色</h2>
+        <div class="role-item">
+            <img src="img2/铃木实优.jpg">
+            <div class="role-text">
+                <h3>铃木实优</h3>
+                <p>女主，班级里的人气辣妹，外向友善，很会照顾别人情绪，但是内心自卑敏感，非常在意他人评价，被谷悠介独特的松弛感吸引。</p >
+            </div>
+        </div>
+        <div class="role-item">
+            <img src="img2/谷悠介.jpg">
+            <div class="role-text">
+                <h3>谷悠介</h3>
+                <p>男主，安静学霸，不爱社交，通透清醒，不迎合别人，有自己的想法。他看见铃木热闹外表下的不安，主动靠近、陪伴铃木。</p >
+            </div>
+        </div>
+
+        <h2>碧蓝之海 角色</h2>
+        <div class="role-item">
+            <img src="img2/北原伊织.jpg">
+            <div class="role-text">
+                <h3>北原伊织</h3>
+                <p>主角，伊豆大学新生，寄居在潜水店，本来想好好享受大学生活，结果被潜水社团带偏，天天参与社团疯狂闹剧。</p >
+            </div>
+        </div>
+        <div class="role-item">
+            <img src="img2/今村耕平.jpg">
+            <div class="role-text">
+                <h3>今村耕平</h3>
+                <p>伊织死党，帅哥，重度二次元宅，经常被社团前辈捉弄，和伊织相爱相杀，是搞笑担当。</p >
+            </div>
+        </div>
+        <div class="role-item">
+            <img src="img2/古手川千纱.jpg">
+             <div class="role-text">
+                 <h3>古手川千纱</h3>
+                 <p>伊织的表妹，热爱潜水，梦想成为潜水教练，性格冷静认真，经常吐槽伊织的沙雕行为。</p >
+             </div>
+         </div>
+         <h2>再见菈菈 角色</h2>
+         <div class="role-item">
+             <img src="img2/菈菈.jpg">
+             <div class="role-text">
+                 <h3>菈菈</h3>
+                 <p>人鱼公主，天真浪漫，向往陆地世界，勇敢追寻爱情，哪怕要承受化为泡沫的代价。两百年后苏醒，依旧保有对爱的期待。</p >
+             </div>
+         </div>
+         <h2>超超超超超喜欢你的100个女朋友 角色</h2>
+         <div class="role-item">
+             <img src="img2/爱城恋太郎.jpg">
+             <div class="role-text">
+                 <h3>爱城恋太郎</h3>
+                 <p>男主，温柔善良，共情力很强，愿意平等珍惜每一位喜欢自己的女孩，是整部番的核心。</p >
+             </div>
+         </div>
+         <div class="role-item">
+             <img src="img2/花园羽香里.jpg">
+             <div class="role-text">
+                 <h3>花园羽香里</h3>
+                 <p>第一位女友，元气活泼，主动向恋太郎告白，性格开朗，是大家的气氛担当。</p >
+             </div>
+         </div>
+     </div>
+     <footer>2026七月新番</footer>
+ </div>
+ <!-- 图片鉴赏 -->
+ <div id="gallery" class="page">
+     <img class="banner" src="img/banner.jpg" alt="banner">
+     <div class="container">
+         <h2>图片鉴赏</h2>
+         <div class="img-grid">
+             <img src="img/fan1.jpg">
+             <img src="img/fan2.jpg">
+             <img src="img/fan3.jpg">
+             <img src="img/fan4.jpg">
+             <img src="img2/花园羽香里.jpg">
+             <img src="img2/爱城恋太郎.jpg">
+             <img src="img2/菈菈.jpg">
+             <img src="img2/古手川千纱.jpg">
+             <img src="img2/今村耕平.jpg">
+             <img src="img2/北原伊织.jpg">
+             <img src="img2/铃木实优.jpg">
+             <img src="img/fan4.1.jpg">
+         </div>
+     </div>
+     <footer>2026七月新番</footer>
+ </div>
+ <!-- 留言 -->
+ <div id="msg" class="page">
+    
+     <div class="container">
+         <h2>留言板块</h2>
+         <p style="margin:10px 0;">欢迎在这里写下你对七月新番的看法！</p >
+         <textarea placeholder="写下你的留言..."></textarea>
+         <br>
+         <button class="submit-btn">提交留言</button>
+     </div>
+     <footer>2026七月新番</footer>
+     </div>
+ <!-- 登录 -->
+ <div id="login" class="page">
+     <div class="login-box">
+         <h2>欢迎登录！</h2>
+         <input type="text" placeholder="账号：请输入邮箱">
+         <input type="password" placeholder="密码：">
+         <button>登录</button>
+         <p style="text-align:center;margin-top:10px;">还没有账号？立即注册</p >
+     </div>
+     <footer>2026七月新番</footer>
+ </div>
+ <script>
+// 页面切换JS
+function switchPage(id, link) {
+    document.querySelectorAll('.page').forEach(function (p) {
+        p.classList.remove('show');
+    });
+    document.getElementById(id).classList.add('show');
+    document.querySelectorAll('nav a').forEach(function (a) {
+        a.classList.remove('active');
+    });
+    if (link) {
+        link.classList.add('active');
+    }
+    window.scrollTo(0, 0);
+    return false;
+}
+</script>
+ </body>
+ </html>
